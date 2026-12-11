@@ -1,0 +1,150 @@
+/* Flashcards.css */
+
+.flashcards-page {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.flashcards-header {
+  text-align: center;
+
+  margin-bottom: 30px;
+}
+
+.flashcards-header h1 {
+  font-size: 28px;
+}
+
+.flashcards-header p {
+  color: var(--muted);
+}
+
+/* Card */
+
+.flashcard-container {
+  perspective: 1000px;
+
+  display: flex;
+
+  justify-content: center;
+}
+
+.flashcard {
+  width: 100%;
+
+  max-width: 650px;
+
+  min-height: 350px;
+
+  background: var(--card-color);
+
+  border: 1px solid var(--border);
+
+  border-radius: 20px;
+
+  box-shadow: var(--shadow);
+
+  padding: 45px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  align-items: center;
+
+  text-align: center;
+
+  transition: transform 0.4s;
+}
+
+.flashcard:hover {
+  transform: translateY(-5px);
+}
+
+.flashcard-label {
+  color: var(--primary);
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  text-transform: uppercase;
+
+  margin-bottom: 20px;
+}
+
+.flashcard-question {
+  font-size: 25px;
+
+  font-weight: 700;
+
+  margin-bottom: 30px;
+}
+
+.flashcard-answer {
+  font-size: 18px;
+
+  color: var(--muted);
+
+  margin-top: 20px;
+}
+
+/* Controls */
+
+.flashcard-controls {
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 15px;
+
+  margin-top: 25px;
+}
+
+.flashcard-button {
+  border: none;
+
+  padding: 11px 20px;
+
+  border-radius: 9px;
+
+  background: var(--primary);
+
+  color: var(--text-color);
+
+  font-weight: 600;
+}
+
+.flashcard-button.secondary {
+  background: var(--card-color);
+
+  color: var(--text-color);
+
+  border: 1px solid var(--border);
+}
+
+.flashcard-progress {
+  text-align: center;
+
+  color: var(--muted);
+
+  font-size: 13px;
+
+  margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+  .flashcard {
+    min-height: 300px;
+
+    padding: 30px 20px;
+  }
+
+  .flashcard-question {
+    font-size: 21px;
+  }
+}

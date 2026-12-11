@@ -1,0 +1,170 @@
+.auth-page {
+  min-height: 100vh;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 30px;
+
+  background: var(--background);
+}
+
+.auth-card {
+  width: 100%;
+
+  max-width: 430px;
+
+  background: linear-gradient(var(--primary-light), var(--primary-color));
+
+  padding: 40px;
+
+  border-radius: 18px;
+
+  border: 1px solid var(--border);
+
+  box-shadow: var(--shadow);
+}
+
+.auth-form {
+  text-align: center;
+
+  margin-bottom: 30px;
+}
+
+.auth-form h1 {
+  color: var(--primary);
+  margin-bottom: 20px;
+
+  font-size: 35px;
+}
+
+.auth-header {
+  text-align: center;
+
+  margin-bottom: 25px;
+}
+
+.auth-header h2 {
+  font-size: 25px;
+}
+
+.auth-header p {
+  color: var(--muted);
+
+  font-size: 14px;
+}
+
+/* Form */
+
+.auth-form {
+  margin-bottom: 18px;
+}
+
+.auth-card label {
+  display: block;
+
+  font-size: 16px;
+
+  font-weight: 600;
+  margin-left: -200px;
+  margin-bottom: 0px;
+
+  
+}
+
+.auth-card input {
+  width: 100%;
+  height: 46px;
+  padding: 10 20px;
+  border: 1px solid var(--inputbox-color);
+  border-radius: 7px;
+  outline: none;
+  display: block;
+  
+}
+
+.auth-card input:focus {
+  border-color: var(--primary);
+
+  box-shadow:  
+        0 0 30px var(--primary),
+        0 0 50px var(--primary-light);
+
+
+}
+
+button{
+  width: 150px;
+  cursor: pointer;
+  z-index: 0;
+  height: 40px;
+  border: none;
+  border-radius: 8px;
+  background: var(--border-color);
+  color: var(--text-color);
+  font:bold;
+  font-size: 15px;
+  margin-left: -17px;
+  margin-bottom: 20px;
+  margin-top: 50px;
+  border:2px solid var(--border-color);
+  
+  
+}
+button:hover {
+  background-color: #4338ca;
+  box-shadow: 0 0 15px 4px rgba(37, 67, 167, 0.7),   
+              0 0 30px 8px rgba(46, 14, 136, 0.795),
+              0 0 35px 8px rgba(40, 2, 75, 0.521);
+  transform: translateY(-2px);
+  
+}
+
+footer {
+  text-align: center;
+
+  margin-top: 20px;
+
+  font-size: 14px;
+
+  color: var(--muted);
+}
+
+ a {
+  color: var(--text-color);
+  text-decoration: none;
+  transition: text-shadow 0.3s ease,color0.3s ease;
+  font-weight: 600;
+}
+ a:hover{
+    color: var(--link-color);
+    text-shadow: 0 0 8px var(--link-color);
+}
+
+
+@media (max-width: 500px) {
+  .auth-page {
+    padding: 15px;
+  }
+
+  .auth-card {
+    padding: 28px 20px;
+  }
+}
+
+input{
+  width: 100%;
+  height: 46px;
+  padding: 0 50px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  outline: none;
+  display: block;
+
+}
+input[type="email"] {
+  margin-bottom: 20px;
+}

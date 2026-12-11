@@ -1,0 +1,365 @@
+app.jsx
+<button
+          type="button"
+          className="counter"
+          onClick={() => setCount((count) => count + 1)}
+        >
+          Count is {count}
+        </button>
+      </section>
+
+      <div className="ticks"></div>
+
+      <section id="next-steps">
+        <div id="docs">
+          <svg className="icon" role="presentation" aria-hidden="true">
+            <use href="/icons.svg#documentation-icon"></use>
+          </svg>
+          <h2>Documentation</h2>
+          <p>Your questions, answered</p>
+          <ul>
+            <li>
+              <a href="https://vite.dev/" target="_blank">
+                <img className="logo" src={viteLogo} alt="" />
+                Explore Vite
+              </a>
+            </li>
+            <li>
+              <a href="https://react.dev/" target="_blank">
+                <img className="button-icon" src={reactLogo} alt="" />
+                Learn more
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div id="social">
+          <svg className="icon" role="presentation" aria-hidden="true">
+            <use href="/icons.svg#social-icon"></use>
+          </svg>
+          <h2>Connect with us</h2>
+          <p>Join the Vite community</p>
+          <ul>
+            <li>
+              <a href="https://github.com/vitejs/vite" target="_blank">
+                <svg
+                  className="button-icon"
+                  role="presentation"
+                  aria-hidden="true"
+                >
+                  <use href="/icons.svg#github-icon"></use>
+                </svg>
+                GitHub
+              </a>
+            </li>
+            <li>
+              <a href="https://chat.vite.dev/" target="_blank">
+                <svg
+                  className="button-icon"
+                  role="presentation"
+                  aria-hidden="true"
+                >
+                  <use href="/icons.svg#discord-icon"></use>
+                </svg>
+                Discord
+              </a>
+            </li>
+            <li>
+              <a href="https://x.com/vite_js" target="_blank">
+                <svg
+                  className="button-icon"
+                  role="presentation"
+                  aria-hidden="true"
+                >
+                  <use href="/icons.svg#x-icon"></use>
+                </svg>
+                X.com
+              </a>
+            </li>
+            <li>
+              <a href="https://bsky.app/profile/vite.dev" target="_blank">
+                <svg
+                  className="button-icon"
+                  role="presentation"
+                  aria-hidden="true"
+                >
+                  <use href="/icons.svg#bluesky-icon"></use>
+                </svg>
+                Bluesky
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <div className="ticks"></div>
+      <section id="spacer"></section>
+    </>
+  )
+}
+
+export default App
+
+
+APP.jsx
+import { useState } from 'react'
+import './components/Hero.css'
+import Hero from './components/Hero.jsx'
+import logo from './assets/logo.png'
+import './App.css'
+
+function App() {
+  return(
+    <>
+    <Header>
+      <h1>Aivora</h1>
+    </Header>
+    <Hero
+    logo={logo}
+    name="Hello, i'm Aivora"
+    bio= "An AI-powered study Assistant, How can i help you today."
+    />
+   
+   </>
+  )
+}
+        
+  Hero.jsx
+  import './Hero.css';
+    function Hero({ logo, name, bio }) {
+      return (
+        <section id="hero" className="hero">
+          <div className="hero__container">
+            <div className="hero__content">
+              <p className="hero__greeting">Hello, I'm</p>
+              <h1 className="hero__logo">{logo}</h1>
+              <h2 className="hero__name">{name}</h2>
+              <p className="hero__bio">{bio}</p>
+            </div>
+            <div className="hero__image">
+              <div className="hero__avatar">
+                <img src="logo.png" alt="Chatbot" className="hero__avatar-img" />
+              </div>
+            </div>
+          </div>
+        </section>
+      );
+    }
+    export default Hero;
+
+    index.css
+
+    :root {
+  --text: #6b6375;
+  --text-h: #08060d;
+  --bg: #fff;
+  --border: #e5e4e7;
+  --code-bg: #f4f3ec;
+  --accent: #aa3bff;
+  --accent-bg: rgba(170, 59, 255, 0.1);
+  --accent-border: rgba(170, 59, 255, 0.5);
+  --social-bg: rgba(244, 243, 236, 0.5);
+  --shadow:
+    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #9ca3af;
+    --text-h: #f3f4f6;
+    --bg: #16171d;
+    --border: #2e303a;
+    --code-bg: #1f2028;
+    --accent: #c084fc;
+    --accent-bg: rgba(192, 132, 252, 0.15);
+    --accent-border: rgba(192, 132, 252, 0.5);
+    --social-bg: rgba(47, 48, 58, 0.5);
+    --shadow:
+      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+  }
+
+  #social .button-icon {
+    filter: invert(1) brightness(2);
+  }
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  width: 1126px;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  border-inline: 1px solid var(--border);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.68px;
+  margin: 32px 0;
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+p {
+  margin: 0;
+}
+
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--text-h);
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--code-bg);
+
+}
+/*navber.jsx
+function Navbar() {
+  return (
+    <header className="navbar">
+
+      <div>
+        <h2>Study Assistant</h2>
+      </div>
+
+      <div className="navbar-user">
+        <span>Student</span>
+        <div className="avatar">
+          
+        </div>
+      </div>
+
+    </header>
+  );
+}
+
+export default Navbar;
+
+function Navbar({ darkMode, setDarkMode })  {
+  const toggleTheme = () => {
+    setDarkMode(!darkMode);
+    document.documentElement.setAttribute("data-theme", darkMode ? "light" : "dark");
+  };
+  var(--border-color);
+  #030000;
+    <>
+    <nav className="navbar">
+        <div className="logo">Aivora</div>
+
+        {/* Desktop Links */}
+        <div className="nav-links">
+          <a href="/">🏠 Dashboard</a>
+          <a href="/upload">📄 Upload PDF</a>
+          <a href="/summaries">🧠 Summaries</a>
+          <a href="/flashcards">🃏 Flashcards</a>
+        </div>
+
+        {/* Hamburger Button */}
+        <button
+          className="menu-btn"
+          onClick={() => setSidebarOpen(true)}
+        >
+          ☰
+        </button>
+      </nav>
+
+      {/* Dark background when sidebar is open */}
+      {sidebarOpen && (<div className="overlay" onClick={() => setSidebarOpen(false)}></div>) }
+      {/* Sidebar */}
+      <aside className={`sidebar ${sidebarOpen ? "open" : ""}`}>
+
+        <div className="sidebar-header">
+
+          <h2>Aivora</h2>
+
+          <button
+            className="close-btn"
+            onClick={() => setSidebarOpen(false)}
+          >
+            ✕
+          </button>
+
+        </div>
+
+        <div className="sidebar-links">
+
+          <a href="/">🏠 Dashboard</a>
+
+          <a href="/upload">📄 Upload PDF</a>
+
+          <a href="/summaries">🧠 Summaries</a>
+
+          <a href="/flashcards">🃏 Flashcards</a>
+
+        </div>
+
+      </aside>
+       <>
+      ```
+      
+      
+  
+export const uploadPDFRequest = async (file) => {
+  const formData = new FormData();
+  formData.append("file", file);
+
+  const response = await API.post("/upload", formData);
+  return response.data;
+};
+
+
+async function handleUpload(file) {
+    const data =await uploadPDFRequest(file, token);
+    setResult(data);
+
+    // API request will be added here later.
+  }
+
+   <FileUpload onUpload={handleUpload}  />

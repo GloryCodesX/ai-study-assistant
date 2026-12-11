@@ -1,0 +1,19 @@
+@baseUrl = http://localhost:8000/api
+
+### Login
+# @name login
+POST {{baseUrl}}/auth/login
+Content-Type: application/json
+
+{ "email": "johnsmith10@gmail.com", "password": "John12345" }
+
+### Me
+GET {{baseUrl}}/auth/me
+Authorization: Bearer {{login.response.body.$.token}}
+
+### Create note
+POST {{baseUrl}}/notes
+Authorization: Bearer {{login.response.body.$.token}}
+Content-Type: application/json
+
+{ "title": "First note", "content": "Hello" }

@@ -1,0 +1,51 @@
+/* PdfUpload.css */
+
+.pdf-upload {
+  width: 100%;
+  max-width: 800px;
+  margin: 30px auto;
+}
+
+.upload-box {
+  border: 2px dashed var(--border);
+  border-radius: 16px;
+  padding: 50px 30px;
+  text-align: center;
+  background: var(--card-color);
+  transition: 0.3s ease;
+}
+
+.upload-box:hover {
+  background: var(--card-color);
+  border-color: var(--primary);
+}
+
+.upload-icon {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.upload-box h2 {
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.upload-box p {
+  color: var(--text-color);
+  margin-bottom: 20px;
+}
+
+.upload-button {
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  background: var(--primary);
+  color: var(--text-color);
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.upload-button:hover {
+  background: var(--primary);
+}

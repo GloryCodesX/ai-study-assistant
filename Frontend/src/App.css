@@ -1,0 +1,29 @@
+.app {
+  min-height: 100vh;
+  background: white;
+  color: #222;
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+}
+
+.app.dark {
+  background: #121212;
+  color: white;
+}
+
+.app.dark .navbar {
+  background: #1e1e1e;
+  color: white;
+}
+
+.app-content {
+  display: flex;
+  flex: 1;
+}
+
+.main-content {
+  flex: 1;
+  padding: 30px;
+  overflow-x: hidden;
+}
